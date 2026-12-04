@@ -41,6 +41,16 @@ export const CERTIFICATIONS = [
     icon: "cap",
   },
   {
+    id: "cert-14",
+    title: "Claude Certified Developer - Foundations",
+    issuer: "Anthropic Academy",
+    issuerKey: "Anthropic",
+    year: "2026 - 2027",
+    credentialId: "fe45d6c2-58fe-431d-b8ab-51be2e159460",
+    url: "https://www.credly.com/badges/fe45d6c2-58fe-431d-b8ab-51be2e159460/public_url",
+    icon: "cap",
+  },
+  {
     id: "cert-7",
     title: "Computer Networks Experiment",
     issuer: "Huawei ICT Academy - IFCE",
